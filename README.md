@@ -2,6 +2,14 @@
 
 Research papers and expository writing by Sahibzada Allahyar and collaborators, covering gaps between primes and the Riemann hypothesis in analytic number theory, and circuit lower bounds in computational complexity.
 
+## The Generalized Riemann Hypothesis for Langlands–Tunnell Maass forms and their GL(3) and GL(4) lifts
+
+*Sahibzada Allahyar · 30 November 2026 · 8 pages*
+
+The paper deduces the Generalized Riemann Hypothesis for the Maass forms of eigenvalue 1/4 attached to even dihedral, tetrahedral and octahedral Galois representations, for their adjoint lifts to GL(3) and symmetric-cube lifts to GL(4), and for monomial Artin L-functions of totally real and CM fields, from the Extended Riemann Hypothesis for Dedekind zeta functions of totally real and CM fields. It also gives the effective square-root Chebotarev density theorem for every Galois totally real or CM field. The field-theoretic and analytic deductions are verified in Lean 4.
+
+[Read the paper](preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf) · [Lean proof](lean/lean_proofs_langlands_tunnell_grh.zip)
+
 ## Infinitely many small prime gaps of 180 or less
 
 *Sahibzada Allahyar and Theodoros Yianni · 22 November 2026 · Zenodo v1 · 34 pages*
