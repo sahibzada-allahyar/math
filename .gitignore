@@ -1,0 +1,7 @@
+.env
+.env.*
+logs/
+*.key
+*.pem
+.lake/
+.DS_Store
