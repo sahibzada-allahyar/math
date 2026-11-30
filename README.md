@@ -8,7 +8,7 @@ Research papers and expository writing by Sahibzada Allahyar and collaborators, 
 
 From the Generalized Riemann Hypothesis for Dirichlet L-functions, the paper eliminates Landau–Siegel zeros for the Dedekind zeta function of every number field (with no restriction to totally real, CM, or abelian fields) and derives an effective Brauer–Siegel theorem with logarithmic residue lower bounds. Heilbronn's character theorem and the deduction of non-existence of Galois simple real zeros in $(1/2, 1)$ are verified in Lean 4.
 
-[Read the paper](preprint/no-siegel-zeros/no_siegel_zeros_effective_brauer_siegel.pdf) · [Lean proof](lean/lean_proofs_no_siegel_zeros.zip)
+[Read the paper](preprint/no-siegel-zeros/no_siegel_zeros_effective_brauer_siegel.pdf) · [Lean proof](lean/lean_proofs_no_siegel_zeros.zip) · [Cite the paper](#citing-the-landausiegel-zeros-paper)
 
 ## The Generalized Riemann Hypothesis for Langlands–Tunnell Maass forms and their GL(3) and GL(4) lifts
 
@@ -16,7 +16,7 @@ From the Generalized Riemann Hypothesis for Dirichlet L-functions, the paper eli
 
 The paper deduces the Generalized Riemann Hypothesis for the Maass forms of eigenvalue 1/4 attached to even dihedral, tetrahedral and octahedral Galois representations, for their adjoint lifts to GL(3) and symmetric-cube lifts to GL(4), and for monomial Artin L-functions of totally real and CM fields, from the Extended Riemann Hypothesis for Dedekind zeta functions of totally real and CM fields. It also gives the effective square-root Chebotarev density theorem for every Galois totally real or CM field. The field-theoretic and analytic deductions are verified in Lean 4.
 
-[Read the paper](preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf) · [Lean proof](lean/lean_proofs_langlands_tunnell_grh.zip)
+[Read the paper](preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf) · [Lean proof](lean/lean_proofs_langlands_tunnell_grh.zip) · [Cite the paper](#citing-the-langlandstunnell-grh-paper)
 
 ## Infinitely many small prime gaps of 180 or less
 
@@ -59,6 +59,48 @@ The paper gives a lower bound of $(17/7-o(1))n$ gates for 3-SAT in the authors�
 Each archive includes source files, pinned dependencies, and build instructions.
 
 ## Citation
+
+### Citing the Landau–Siegel zeros paper
+
+Allahyar, S. (2026). *No Landau–Siegel Zeros for Dedekind Zeta Functions and the Effective Brauer–Siegel Theorem for Number Fields* (Version 1, 30 November 2026, 7 pp.). [Permanent link to v1](https://github.com/sahibzada-allahyar/math/blob/no-siegel-zeros-2026-11-30-v1/preprint/no-siegel-zeros/no_siegel_zeros_effective_brauer_siegel.pdf) · [Latest version](https://github.com/sahibzada-allahyar/math/blob/main/preprint/no-siegel-zeros/no_siegel_zeros_effective_brauer_siegel.pdf) · [BibTeX](preprint/no-siegel-zeros/citation.bib).
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{allahyar_2026_no_siegel_zeros,
+  author       = {Allahyar, Sahibzada},
+  title        = {No {Landau}--{Siegel} Zeros for {Dedekind} Zeta Functions and the Effective {Brauer}--{Siegel} Theorem for Number Fields},
+  year         = {2026},
+  month        = nov,
+  howpublished = {Preprint},
+  note         = {Version 1, 30 November 2026, 7 pages},
+  url          = {https://github.com/sahibzada-allahyar/math/blob/no-siegel-zeros-2026-11-30-v1/preprint/no-siegel-zeros/no_siegel_zeros_effective_brauer_siegel.pdf}
+}
+```
+
+</details>
+
+### Citing the Langlands–Tunnell GRH paper
+
+Allahyar, S. (2026). *The Generalized Riemann Hypothesis for Langlands–Tunnell Maass Forms and Their GL(3) and GL(4) Lifts* (Version 1, 30 November 2026, 8 pp.). [Permanent link to v1](https://github.com/sahibzada-allahyar/math/blob/langlands-tunnell-grh-2026-11-30-v1/preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf) · [Latest version](https://github.com/sahibzada-allahyar/math/blob/main/preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf) · [BibTeX](preprint/langlands-tunnell-grh/citation.bib).
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{allahyar_2026_langlands_tunnell_grh,
+  author       = {Allahyar, Sahibzada},
+  title        = {The Generalized {Riemann} Hypothesis for {Langlands}--{Tunnell} {Maass} Forms and Their {$\mathrm{GL}(3)$} and {$\mathrm{GL}(4)$} Lifts},
+  year         = {2026},
+  month        = nov,
+  howpublished = {Preprint},
+  note         = {Version 1, 30 November 2026, 8 pages},
+  url          = {https://github.com/sahibzada-allahyar/math/blob/langlands-tunnell-grh-2026-11-30-v1/preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf}
+}
+```
+
+</details>
 
 ### Citing the prime gaps paper
 
