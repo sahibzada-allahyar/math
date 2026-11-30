@@ -2,6 +2,14 @@
 
 Research papers and expository writing by Sahibzada Allahyar and collaborators, covering gaps between primes and the Riemann hypothesis in analytic number theory, and circuit lower bounds in computational complexity.
 
+## Odlyzko discriminant bounds, finite class field towers, and Bach's class group theorem for totally real and CM number fields
+
+*Sahibzada Allahyar · 30 November 2026 · 6 pages*
+
+From the Extended Riemann Hypothesis for Dedekind zeta functions of totally real and CM fields, the paper derives the sharp Odlyzko–Serre–Poitou root-discriminant lower bounds ($215.3325\dots$ for totally real fields and $44.7632\dots$ for CM fields), proves finiteness of the wide Hilbert class field tower for every totally real field with root discriminant below $215.3325\dots$ (in particular every real quadratic field $\mathbb{Q}(\sqrt{D})$ with $D \le 46{,}368$), and establishes Bach's $12(\log|D_K|)^2$ class group generation bound for every totally real number field together with a sharp parity dichotomy for imaginary quadratic Hilbert class fields. The field-theoretic tower closures, Gaussian Weil asymptotics, tower finiteness theorem, numerical bounds, and dihedral parity criterion are verified in Lean 4.
+
+[Read the paper](preprint/odlyzko-towers/odlyzko_discriminant_bounds_class_field_towers.pdf) · [Lean proof](lean/lean_proofs_odlyzko_towers.zip) · [Cite the paper](#citing-the-odlyzko-discriminant-bounds-paper)
+
 ## No Landau–Siegel zeros for Dedekind zeta functions and the effective Brauer–Siegel theorem for number fields
 
 *Sahibzada Allahyar · 30 November 2026 · 7 pages*
@@ -59,6 +67,27 @@ The paper gives a lower bound of $(17/7-o(1))n$ gates for 3-SAT in the authors�
 Each archive includes source files, pinned dependencies, and build instructions.
 
 ## Citation
+
+### Citing the Odlyzko discriminant bounds paper
+
+Allahyar, S. (2026). *Odlyzko Discriminant Bounds, Finite Class Field Towers, and Bach's Class Group Theorem for Totally Real and CM Number Fields* (Version 1, 30 November 2026, 6 pp.). [Permanent link to v1](https://github.com/sahibzada-allahyar/math/blob/odlyzko-towers-2026-11-30-v1/preprint/odlyzko-towers/odlyzko_discriminant_bounds_class_field_towers.pdf) · [Latest version](https://github.com/sahibzada-allahyar/math/blob/main/preprint/odlyzko-towers/odlyzko_discriminant_bounds_class_field_towers.pdf) · [BibTeX](preprint/odlyzko-towers/citation.bib).
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{allahyar_2026_odlyzko_towers,
+  author       = {Allahyar, Sahibzada},
+  title        = {{Odlyzko} Discriminant Bounds, Finite Class Field Towers, and {Bach}'s Class Group Theorem for Totally Real and {CM} Number Fields},
+  year         = {2026},
+  month        = nov,
+  howpublished = {Preprint},
+  note         = {Version 1, 30 November 2026, 6 pages},
+  url          = {https://github.com/sahibzada-allahyar/math/blob/odlyzko-towers-2026-11-30-v1/preprint/odlyzko-towers/odlyzko_discriminant_bounds_class_field_towers.pdf}
+}
+```
+
+</details>
 
 ### Citing the Landau–Siegel zeros paper
 
