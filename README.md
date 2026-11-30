@@ -2,6 +2,14 @@
 
 Research papers and expository writing by Sahibzada Allahyar and collaborators, covering gaps between primes and the Riemann hypothesis in analytic number theory, and circuit lower bounds in computational complexity.
 
+## No Landau–Siegel zeros for Dedekind zeta functions and the effective Brauer–Siegel theorem for number fields
+
+*Sahibzada Allahyar · 30 November 2026 · 7 pages*
+
+From the Generalized Riemann Hypothesis for Dirichlet L-functions, the paper eliminates Landau–Siegel zeros for the Dedekind zeta function of every number field (with no restriction to totally real, CM, or abelian fields) and derives an effective Brauer–Siegel theorem with logarithmic residue lower bounds. Heilbronn's character theorem and the deduction of non-existence of Galois simple real zeros in $(1/2, 1)$ are verified in Lean 4.
+
+[Read the paper](preprint/no-siegel-zeros/no_siegel_zeros_effective_brauer_siegel.pdf) · [Lean proof](lean/lean_proofs_no_siegel_zeros.zip)
+
 ## The Generalized Riemann Hypothesis for Langlands–Tunnell Maass forms and their GL(3) and GL(4) lifts
 
 *Sahibzada Allahyar · 30 November 2026 · 8 pages*
