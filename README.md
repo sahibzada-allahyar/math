@@ -112,7 +112,7 @@ Allahyar, S. (2026). *No Landau–Siegel Zeros for Dedekind Zeta Functions and t
 
 ### Citing the Langlands–Tunnell GRH paper
 
-Allahyar, S. (2026). *The Generalized Riemann Hypothesis for Langlands–Tunnell Maass Forms and Their GL(3) and GL(4) Lifts* (Version 1, 30 November 2026, 8 pp.). [Permanent link to v1](https://github.com/sahibzada-allahyar/math/blob/langlands-tunnell-grh-2026-11-30-v1/preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf) · [Latest version](https://github.com/sahibzada-allahyar/math/blob/main/preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf) · [BibTeX](preprint/langlands-tunnell-grh/citation.bib).
+Allahyar, S. (2026). *The Generalized Riemann Hypothesis for Langlands–Tunnell Maass Forms and Their GL(3) and GL(4) Lifts* (Version 2, 1 December 2026, 8 pp.). [Permanent link to v2](https://github.com/sahibzada-allahyar/math/blob/langlands-tunnell-grh-2026-12-01-v2/preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf) · [Earlier v1](https://github.com/sahibzada-allahyar/math/blob/langlands-tunnell-grh-2026-11-30-v1/preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf) · [Latest version](https://github.com/sahibzada-allahyar/math/blob/main/preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf) · [BibTeX](preprint/langlands-tunnell-grh/citation.bib).
 
 <details>
 <summary>BibTeX</summary>
@@ -122,10 +122,10 @@ Allahyar, S. (2026). *The Generalized Riemann Hypothesis for Langlands–Tunnell
   author       = {Allahyar, Sahibzada},
   title        = {The Generalized {Riemann} Hypothesis for {Langlands}--{Tunnell} {Maass} Forms and Their {$\mathrm{GL}(3)$} and {$\mathrm{GL}(4)$} Lifts},
   year         = {2026},
-  month        = nov,
+  month        = dec,
   howpublished = {Preprint},
-  note         = {Version 1, 30 November 2026, 8 pages},
-  url          = {https://github.com/sahibzada-allahyar/math/blob/langlands-tunnell-grh-2026-11-30-v1/preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf}
+  note         = {Version 2, 1 December 2026, 8 pages},
+  url          = {https://github.com/sahibzada-allahyar/math/blob/langlands-tunnell-grh-2026-12-01-v2/preprint/langlands-tunnell-grh/grh_langlands_tunnell_maass_forms.pdf}
 }
 ```
 
