@@ -2,6 +2,14 @@
 
 Research papers and expository writing by Sahibzada Allahyar and collaborators, covering gaps between primes and the Riemann hypothesis in analytic number theory, and circuit lower bounds in computational complexity.
 
+## Generalized Fermat's Last Theorem over Number Fields: An Unconditional Criterion via a Class Group and an Obstruction Polynomial
+
+*Sahibzada Allahyar 路 20 December 2026 路 Zenodo 路 24 pages*
+
+The paper characterizes the number fields $K$ over which $x^m + y^m = z^m$ has no solution with $xyz \ne 0$ for any integer $m \ge 3$. For $m = 3$, the test asks whether the affine curve $B^2 = A^3 + 16$ has ideal class number three or nine over $K$. For all $m \ge 4$, it asks whether a single integer polynomial has no root in $K$. The paper uses an effective number-field $abc$ inequality to construct the polynomial and finiteness of the $2$-primary Tate鈥揝hafarevich group of an auxiliary elliptic curve to decide the cubic test.
+
+[Read the paper](preprint/generalized-fermat/fermat.pdf) 路 [Zenodo publication](https://zenodo.org/records/25462163) 路 [Cite the paper](#citing-the-generalized-fermat-paper)
+
 ## Odlyzko discriminant bounds, finite class field towers, and Bach's class group theorem for totally real and CM number fields
 
 *Sahibzada Allahyar 路 30 November 2026 路 6 pages*
@@ -67,6 +75,27 @@ The paper gives a lower bound of $(17/7-o(1))n$ gates for 3-SAT in the authors鈥
 Each archive includes source files, pinned dependencies, and build instructions.
 
 ## Citation
+
+### Citing the Generalized Fermat paper
+
+Allahyar, Sahibzada. (2026). *Generalized Fermat's Last Theorem over Number Fields: An Unconditional Criterion via a Class Group and an Obstruction Polynomial*. Zenodo. [DOI 10.5281/zenodo.25462163](https://doi.org/10.5281/zenodo.25462163) 路 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{allahyar_2026_generalized_fermat,
+  author       = {Allahyar, Sahibzada},
+  title        = {{Generalized Fermat's Last Theorem over Number Fields: An Unconditional Criterion via a Class Group and an Obstruction Polynomial}},
+  year         = {2026},
+  month        = dec,
+  howpublished = {Zenodo preprint},
+  doi          = {10.5281/zenodo.25462163},
+  url          = {https://zenodo.org/records/25462163}
+}
+```
+
+</details>
 
 ### Citing the Odlyzko discriminant bounds paper
 
